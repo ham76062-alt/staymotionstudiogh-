@@ -298,10 +298,10 @@
       footer.site p{color:var(--grey);font-size:15px;max-width:30em}
       .foot-bottom{border-top:1px solid #1c1c1c;margin-top:48px;padding-top:24px;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between;color:var(--grey-2);font-size:13.5px}
       .foot-bottom a{display:inline;padding:0}
-      .socials{display:flex;gap:10px;margin-top:20px}
-      .socials a{width:42px;height:42px;border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0}
-      .socials a:hover{border-color:var(--gold)}
-      .socials svg{width:19px;height:19px;fill:var(--gold-2)}
+      .socials{display:flex;gap:10px;margin-top:20px;justify-content:flex-start;align-items:center}
+      footer.site .socials a{width:44px;height:44px;border:1px solid var(--line);border-radius:10px;display:flex;align-items:center;justify-content:center;padding:0;flex:none;line-height:0}
+      footer.site .socials a:hover{border-color:var(--gold)}
+      .socials svg{width:19px;height:19px;fill:var(--gold-2);display:block;flex:none;margin:auto}
 
       /* floating whatsapp */
       .wa-fab{position:fixed;right:20px;bottom:20px;z-index:70;width:58px;height:58px;border-radius:50%;background:linear-gradient(180deg,#ecd9ab,#c8a55e);display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px -8px rgba(0,0,0,.7);text-decoration:none}
@@ -367,6 +367,63 @@
         .ba img,.ba .after img,.ba video,.ba .after video{height:300px}
         .modal img{height:220px}
         .brand .word{font-size:15px;letter-spacing:.26em}
+      }
+
+      /* ---------- mobile optimization ---------- */
+      html,body{overflow-x:hidden;overflow-x:clip}
+      video,iframe{max-width:100%}
+      @media (max-width:720px){
+        body{font-size:16px}
+        .wrap{padding:0 18px}
+        .nav{padding:0 16px;gap:14px;height:68px}
+        .burger{width:44px;height:44px;display:flex;align-items:center;justify-content:center;padding:6px}
+        .mobile-menu{padding:8px 18px 18px}
+        .mobile-menu a{min-height:48px;display:flex;align-items:center;padding:10px 0}
+        .hero{padding:118px 0 72px}
+        .hero h1{font-size:clamp(36px,11vw,46px)}
+        .hero .sub{font-size:16.5px}
+        .page-hero{padding:118px 0 52px}
+        .page-hero h1{font-size:clamp(30px,9vw,40px)}
+        h2.sec{font-size:clamp(27px,8vw,34px)}
+        .lead{font-size:16.5px}
+        .final-cta{padding:72px 0 100px}
+        .final-cta h2{font-size:clamp(30px,9vw,40px)}
+        .sec-head{margin-bottom:36px}
+        .btn{max-width:100%;justify-content:center;text-align:center;padding:13px 20px;font-size:15px;white-space:normal}
+        .hero-ctas{gap:12px;margin-top:28px}
+        .card{padding:24px 20px}
+        .num-card{gap:14px;padding:22px 0}
+        .num-card .n{width:40px;font-size:26px}
+        .chip{max-width:100%;font-size:13.5px;padding:8px 14px}
+        .filters button{min-height:44px;padding:10px 16px}
+        .ba .tag{font-size:10px;letter-spacing:.12em;padding:5px 9px;top:10px}
+        .ba .tag.b{left:10px}
+        .ba .tag.a{right:10px}
+        .ba .handle::after{padding:10px 12px}
+        .work-card .wb{padding:18px 18px 22px}
+        .embed-card .eb{padding:16px 18px 20px}
+        .modal-back{padding:16px 10px}
+        .modal .mb{padding:22px 20px 26px}
+        .modal-close{width:44px;height:44px}
+        img[style*="height:420px"],img[style*="height:400px"]{height:260px !important}
+        img[style*="min-height:340px"]{height:260px !important;min-height:0 !important}
+        footer.site{padding:52px 0 118px}
+        footer.site a{padding:8px 0}
+        footer.site .socials a{padding:0}
+        .foot-bottom{gap:8px}
+        .contact-card a.val,.contact-card p.val{word-break:break-word}
+        footer.site a[href^="mailto:"]{word-break:break-all}
+        .wa-fab{right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+        .top-fab{right:23px;bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+      }
+      @media (max-width:400px){
+        .brand .word{font-size:13.5px;letter-spacing:.2em}
+        .logo-badge{width:40px;height:40px}
+        .mock-suites{gap:8px;padding:10px}
+        .suite .sb{padding:7px 8px 9px}
+        .bookbar .cell{padding:7px 8px}
+        .bookbar .cell strong{font-size:11px;white-space:normal}
+        .hero-meta{gap:8px;font-size:13px}
       }
     </style>
   </head>
